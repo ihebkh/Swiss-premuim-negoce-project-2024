@@ -1,0 +1,66 @@
+{
+  "cars-limousines": {
+    "menu": {
+      "Home Page": {
+        "id": 0,
+        "href": "/cars-limousines",
+        "title": "Home Page",
+        "Icon": "HomepageIcon"
+      },
+      "Marketing": {
+        "id": 1,
+        "href": "/cars-limousines/marketing",
+        "title": "Marketing dashboard",
+        "Icon": "AgencyIcon"
+      },
+      "Sales": {
+        "id": 2,
+        "href": "/cars-limousines/sales",
+        "title": "Sales dashboard",
+        "Icon": "AgencyIcon"
+      },
+      "Operations": {
+        "id": 3,
+        "href": "/cars-limousines/operations",
+        "title": "Operations dashboard",
+        "Icon": "AgencyIcon"
+      },
+      "Manager": {
+        "id": 4,
+        "href": "/cars-limousines/manager",
+        "title": "Manager dashboard",
+        "Icon": "AgencyIcon"
+      },
+      "Machine Learning": {
+        "id": 5,
+        "href": "/cars-limousines/machine-learning",
+        "title": "Trend Predictor",
+        "Icon": "AgencyIcon"
+      },
+      "Machine Learning2": {
+        "id": 5,
+        "href": "/cars-limousines/machine-learning-2",
+        "title": "Optimize Advisor",
+        "Icon": "AgencyIcon"
+      }
+    },
+    "title": "Cars & Limousines"
+  },
+  "homepage": {
+    "menu": {
+      "Dashboard": {
+        "id": 0,
+        "href": "/",
+        "title": "Dashboard",
+        "Icon": "DashboardIcon"
+      },
+      "Cars & Limousines": {
+        "id": 1,
+        "href": "/cars-limousines",
+        "title": "Cars & Limousines",
+        "Icon": "VehicleIcon"
+      }
+    },
+    "title": "Dashboard"
+  }
+}
